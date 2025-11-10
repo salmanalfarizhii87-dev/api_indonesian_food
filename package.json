@@ -1,0 +1,23 @@
+{
+  "name": "nusantara-recipe-api",
+  "version": "1.0.0",
+  "description": "Public REST API for Indonesian recipe data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "normalize": "node normalize-data.js"
+  },
+  "keywords": [
+    "indonesian",
+    "recipe",
+    "api",
+    "nusantara",
+    "food"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "marked": "^9.1.0"
+  }
+}
