@@ -2,7 +2,7 @@
 
 A public REST API serving Indonesian recipe data with full-text search capabilities.
 
-**Base URL:** `https://YOUR_PROJECT_NAME.vercel.app`
+**Base URL:** `https://api-indonesian-food.vercel.app/`
 
 ---
 
@@ -147,94 +147,7 @@ axios.get('https://YOUR_PROJECT_NAME.vercel.app/recipes', {
 
 ---
 
-## 🚀 Local Development
 
-### Prerequisites
-- Node.js (v14 or higher)
-- npm
-
-### Installation
-
-1. Clone the repository
-```bash
-git clone <your-repo-url>
-cd api_indonesian_food
-```
-
-2. Install dependencies
-```bash
-npm install
-```
-
-3. Normalize the raw data
-```bash
-npm run normalize
-```
-
-4. Start the server
-```bash
-npm start
-```
-
-The API will be available at `http://localhost:3000`
-
----
-
-## 🌐 Deployment to Vercel
-
-### One-time Setup
-
-1. Install Vercel CLI globally (if not already installed)
-```bash
-npm install -g vercel
-```
-
-2. Login to Vercel
-```bash
-vercel login
-```
-
-### Deploy
-
-1. Make sure dependencies are installed
-```bash
-npm install
-```
-
-2. Generate normalized data
-```bash
-npm run normalize
-```
-
-3. Deploy to Vercel
-```bash
-vercel
-```
-
-For production deployment:
-```bash
-vercel --prod
-```
-
-Vercel will provide you with a live URL like: `https://your-project-name.vercel.app`
-
----
-
-## 📁 Project Structure
-
-```
-/
-├── data/
-│   ├── indonesian_recipe.json  (raw input - DO NOT MODIFY)
-│   └── recipes.json            (normalized output)
-├── server.js                   (Express API server)
-├── normalize-data.js           (Data transformation script)
-├── package.json
-├── vercel.json                 (Vercel deployment config)
-└── README.md
-```
-
----
 
 ## 📊 Data Fields
 
